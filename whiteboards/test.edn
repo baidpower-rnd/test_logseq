@@ -1,0 +1,208 @@
+{:blocks (
+{:block/content "hi\n\nohsfuih\n\nnsahos"
+:block/format :markdown
+:block/left 
+{:block/uuid #uuid "6a34088d-94ad-40bf-9e7e-0553ce886388"}
+:block/parent 
+{:block/uuid #uuid "6a34088d-94ad-40bf-9e7e-0553ce886388"}
+:block/properties 
+{}
+:block/uuid #uuid "6a340929-748d-4220-aa5a-9dd7954cb6f2"} 
+{:block/created-at 1781795162524
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:blockType "B"
+:stroke "purple"
+:rotation 0
+:collapsed false
+:borderRadius 8
+:index 0
+:scale [1 1]
+:pageId "6a340929-748d-4220-aa5a-9dd7954cb6f2"
+:scaleLevel "md"
+:fill "purple"
+:compact true
+:isAutoResizing false
+:type "logseq-portal"
+:size [400 137]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "e34e8820-6b26-11f1-abb9-2b99d356bfb5"
+:noFill false
+:point [672 192]
+:parentId "6a34088d-94ad-40bf-9e7e-0553ce886388"
+:collapsedHeight 0
+:nonce 1781795019333}}
+:block/updated-at 1781795162524} 
+{:block/created-at 1781795192644
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 1
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "pencil"
+:points [[0 0 0.5]]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "40082c10-6b27-11f1-abb9-2b99d356bfb5"
+:noFill true
+:point [1668.175000000001 450.05]
+:parentId "6a34088d-94ad-40bf-9e7e-0553ce886388"
+:nonce 1781795174739
+:isComplete true}}
+:block/updated-at 1781795192644} 
+{:block/created-at 1781795192644
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 2
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "highlighter"
+:points [[0 0 0.5]]
+:strokeType "line"
+:strokeWidth 2
+:opacity 0.5
+:id "41bd2f10-6b27-11f1-abb9-2b99d356bfb5"
+:noFill true
+:point [1373.175000000001 396.05]
+:parentId "6a34088d-94ad-40bf-9e7e-0553ce886388"
+:nonce 1781795177603
+:isComplete true}}
+:block/updated-at 1781795192644} 
+{:block/created-at 1781795202332
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 3
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "highlighter"
+:points [[0 0 0.5]]
+:strokeType "line"
+:strokeWidth 2
+:opacity 0.5
+:id "43f23780-6b27-11f1-abb9-2b99d356bfb5"
+:noFill true
+:point [1389.175000000001 480.05]
+:parentId "6a34088d-94ad-40bf-9e7e-0553ce886388"
+:nonce 1781795181306
+:isComplete true}}
+:block/updated-at 1781795202332} 
+{:block/created-at 1781795213180
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 4
+:scale [1 1]
+:scaleLevel "xl"
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "504aec22-6b27-11f1-abb9-2b99d356bfb5"
+:fontWeight 400
+:noFill true
+:point [1104 320]
+:fontSize 48
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 0]}
+:end 
+{:id "end"
+:canBind true
+:point [80 72]
+:bindingId nil}}
+:decorations 
+{:start "arrow"
+:end "arrow"}
+:parentId "6a34088d-94ad-40bf-9e7e-0553ce886388"
+:nonce 1781795202028
+:italic false}}
+:block/updated-at 1781795213180} 
+{:block/created-at 1781795334896
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:blockType "B"
+:stroke ""
+:collapsed false
+:borderRadius 8
+:index 5
+:scale [1 1]
+:pageId "695ceb6e-4f8e-432d-8e48-c6f67ac1a898"
+:scaleLevel "md"
+:fill ""
+:compact true
+:isAutoResizing true
+:type "logseq-portal"
+:size [400 41.00001525878906]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "95e51170-6b27-11f1-abb9-2b99d356bfb5"
+:noFill false
+:point [1224 176]
+:parentId "6a34088d-94ad-40bf-9e7e-0553ce886388"
+:collapsedHeight 0
+:nonce 1781795318793}}
+:block/updated-at 1781795334896} 
+{:block/created-at 1781795346522
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:blockType "P"
+:stroke ""
+:collapsed false
+:borderRadius 8
+:index 6
+:scale [1 1]
+:pageId "fdu"
+:scaleLevel "md"
+:fill ""
+:compact false
+:isAutoResizing true
+:type "logseq-portal"
+:size [400 115]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "a1dae590-6b27-11f1-abb9-2b99d356bfb5"
+:noFill false
+:point [1400 200]
+:parentId "6a34088d-94ad-40bf-9e7e-0553ce886388"
+:collapsedHeight 0
+:nonce 1781795338860}}
+:block/updated-at 1781795346522})
+:pages (
+{:block/uuid #uuid "6a34088d-94ad-40bf-9e7e-0553ce886388"
+:block/properties 
+{:ls-type :whiteboard-page
+:logseq.tldraw.page 
+{:id "6a34088d-94ad-40bf-9e7e-0553ce886388"
+:name "test"
+:bindings 
+{}
+:nonce 1
+:assets []
+:shapes-index ("e34e8820-6b26-11f1-abb9-2b99d356bfb5" "40082c10-6b27-11f1-abb9-2b99d356bfb5" "41bd2f10-6b27-11f1-abb9-2b99d356bfb5" "43f23780-6b27-11f1-abb9-2b99d356bfb5" "504aec22-6b27-11f1-abb9-2b99d356bfb5" "95e51170-6b27-11f1-abb9-2b99d356bfb5" "a1dae590-6b27-11f1-abb9-2b99d356bfb5")}}
+:block/updated-at 1781795346522
+:block/created-at 1781794957676
+:block/type "whiteboard"
+:block/name "test"
+:block/original-name "test"})}

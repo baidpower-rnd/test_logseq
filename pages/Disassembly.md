@@ -1,0 +1,3 @@
+- Shows the assembly equivalent of C code.
+- Shows the address of each instruction in program memory (instruction region)
+- To see opcode of the instruction `Right clk (on address) -> Show opcode`

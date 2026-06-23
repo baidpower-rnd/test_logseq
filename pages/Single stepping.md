@@ -1,0 +1,8 @@
+- Single stepping -> Executes instructions one after another
+- Step into -> Execution goes into an function
+- Step over -> Runs a function in a single go
+- Step out -> Used to take the execution out from a function by running the rest of the function in a go
+- *Instruction stepping mode* -> Stepping instruction execution one by one from assembly
+- *Reset* -> Resets the chip
+-
+-

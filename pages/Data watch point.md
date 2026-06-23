@@ -1,0 +1,10 @@
+- Used to detect modification of global data.
+	- Probable cause:
+		- In big project some other file may be contaminating the global var
+		- May be stack overflow
+	- **Setting data watch Point:**
+		- `Window -> Show View -> Breakpoints -> (in breakpoint win from dropdown) Add Watchpoint`
+			- `Expression to watch: name or address of global var`
+			- `Set option: Read or write`
+			-
+-

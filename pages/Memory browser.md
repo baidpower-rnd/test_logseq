@@ -1,0 +1,2 @@
+- Shows a portion of memory
+- Memory can be exported as text or csv

@@ -1,0 +1,6 @@
+- Coined by:
+	- AI-> John McCarthy
+	- ML-> Arthur Samuel
+- ### Feature Selection
+	- ![image.png](../assets/image_1782108813652_0.png)
+	-

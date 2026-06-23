@@ -1,0 +1,7 @@
+- Centre of Discussion: [[ARM Cortex-M]]
+- MCU: [[STM32L433RC]]
+- Width of the [[system bus]] is 32 bit -> it supports 2^32 addresses
+	- from 0x0000 0000 to 0xFFFF FFFF
+		- IC manufacturers try to put different peripherals in this address spaces
+		-
+-

@@ -1,0 +1,5 @@
+- **Special Function Registers**
+- Memory Mapped Registers (MMR) of different peripherals (ie. CAN, POWER, GPIO, I2C)
+	- SFR: MCU specific registers
+	- Register Win: Processor specific registers
+- We can direct control peripherals by writing to SFR directly

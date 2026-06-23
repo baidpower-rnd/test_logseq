@@ -1,0 +1,3 @@
+- Call stack window shows the function call sequence.
+- We can see all the [[local variable]] in each stack level
+- We can detect the source of problem

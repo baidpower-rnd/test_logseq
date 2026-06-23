@@ -1,4 +1,5 @@
-## [[Bit Manipulation]]
+- Standard C library [[libc]]
+- ## [[Bit Manipulation]]
 - `reg = (1u << n)` -> forces nth bit to 1, others unchanged
 - `reg |= (1u << n)` -> forces nth bit to 1, others unchanged
 - `reg &= ~(1u << n)` -> clears nth bit

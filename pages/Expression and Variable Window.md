@@ -1,0 +1,9 @@
+- Shows [[global variables]]
+- Simple expression can be calculated here
+	- Ex:
+		- We have a [[local variable]] x;
+			- - We can have &x
+			- x++
+			- X+3
+			- x=10
+			- x = 12*x

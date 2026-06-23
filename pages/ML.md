@@ -1,0 +1,4 @@
+- https://youtube.com/playlist?list=PL2W3vuZhQuqPR6cCrmPkrtFzWkbOlnpLu&si=sNC67iyRlqoLdZFj
+- Vid by: Swan Hymel
+- Channel: Digikey
+- ML on [[ARM Cortex-M]]

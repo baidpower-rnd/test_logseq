@@ -1,7 +1,7 @@
 # RPi [[GPIO]] Programming
 - ### DigitalRead:
 	- gpio_read.c
-	  ```
+	  ```c
 	  #include <stdio.h>
 	  #include <stdint.h>
 	  #include <fcntl.h>
@@ -58,7 +58,7 @@
 -
 - ### Blink
 	- blink.c
-	  ```
+	  ```C
 	  #include <stdio.h>
 	  #include <stdint.h>
 	  #include <unistd.h>

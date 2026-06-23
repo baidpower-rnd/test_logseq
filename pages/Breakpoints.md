@@ -1,0 +1,3 @@
+- Execution will be halted when PC == Breakpoint address
+- There is a limit of number of breakpoint in a program
+	- This depends num of h/w breakpoint
